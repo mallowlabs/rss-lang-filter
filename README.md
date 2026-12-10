@@ -23,7 +23,7 @@ The service provides an API endpoint (`/feed`) that accepts two parameters:
 ### Example
 
 ```
-http://localhost:3000/feed?url=https%3A%2F%2Fexample.com%2Frss&lang=en
+http://localhost:5173/feed?url=https%3A%2F%2Fexample.com%2Frss&lang=en
 ```
 
 This will fetch the RSS feed from https://example.com/rss and return only items in English.
